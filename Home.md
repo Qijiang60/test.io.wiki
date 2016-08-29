@@ -31,6 +31,6 @@ http://www.ieee-stc.org/proceedings/2010/pdfs/SSJ2626.pdf
 https://www.agilealliance.org/wp-content/uploads/files/session_pdfs/Rally_Agile_High_Assurance_Reg_Environments.pdf
 http://www.tutorialspoint.com/scrum/index.htm
 http://www.tutorialspoint.com/agile/agile_primer.htm
-
-
+https://xehelp.rallydev.com/agile-rally-five-easy-steps
+http://rally.readthedocs.io/en/latest/reports.html
 
