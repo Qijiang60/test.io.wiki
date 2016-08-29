@@ -29,7 +29,7 @@ Defining an Agile Environment
 • Agile Reading List
 http://www.ieee-stc.org/proceedings/2010/pdfs/SSJ2626.pdf
 
-
+http://www.tutorialspoint.com/scrum/index.htm
 http://www.tutorialspoint.com/agile/agile_primer.htm
 
 
