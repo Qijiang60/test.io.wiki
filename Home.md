@@ -28,7 +28,7 @@ Defining an Agile Environment
 • The Great Challenges
 • Agile Reading List
 http://www.ieee-stc.org/proceedings/2010/pdfs/SSJ2626.pdf
-
+https://www.agilealliance.org/wp-content/uploads/files/session_pdfs/Rally_Agile_High_Assurance_Reg_Environments.pdf
 http://www.tutorialspoint.com/scrum/index.htm
 http://www.tutorialspoint.com/agile/agile_primer.htm
 
